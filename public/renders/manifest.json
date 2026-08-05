@@ -1,0 +1,62 @@
+[
+  {
+    "name": "facility-drums",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "family-auxiliaries",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "family-polymers",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "family-silicones",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "family-softeners",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "family-solvents",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "name": "hero-carboy",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "lab-glassware",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "macro-ink",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "macro-pour",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "macro-weave",
+    "width": 1536,
+    "height": 1024
+  },
+  {
+    "name": "og-cover",
+    "width": 1200,
+    "height": 800
+  }
+]

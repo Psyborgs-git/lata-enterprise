@@ -1,0 +1,7432 @@
+[
+  {
+    "slug": "0349-emulsion",
+    "code": "0349",
+    "name": "0349 EMULSION",
+    "display": "0349 Emulsion",
+    "family": "polymers",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "2-8040-polymer",
+    "code": "28040",
+    "name": "2-8040 POLYMER",
+    "display": "2-8040 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "2-8209-a-polymer",
+    "code": "8209",
+    "name": "2-8209 A POLYMER",
+    "display": "2-8209 A Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "2-8460-polymer",
+    "code": "28460",
+    "name": "2-8460 POLYMER",
+    "display": "2-8460 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "3-0213-polymer",
+    "code": "30213",
+    "name": "3-0213 POLYMER",
+    "display": "3-0213 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "3877-silicone-fluid",
+    "code": "3877",
+    "name": "3877 SILICONE FLUID",
+    "display": "3877 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "4010-polymer-4000cs",
+    "code": "4010",
+    "name": "4010 POLYMER 4000CS",
+    "display": "4010 Polymer 4000CS",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8041-polymer",
+    "code": "8041",
+    "name": "8041 POLYMER",
+    "display": "8041 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8413-fluid",
+    "code": "8413",
+    "name": "8413 FLUID",
+    "display": "8413 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8417-fluid",
+    "code": "8417",
+    "name": "8417 FLUID",
+    "display": "8417 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "85-no",
+    "code": "85NO",
+    "name": "85 NO",
+    "display": "85 NO",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8630-fluid",
+    "code": "8630",
+    "name": "8630 FLUID",
+    "display": "8630 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8650-polymer",
+    "code": "8650",
+    "name": "8650 POLYMER",
+    "display": "8650 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "8803-fluid",
+    "code": "8803",
+    "name": "8803 FLUID",
+    "display": "8803 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "8822-fluid",
+    "code": "8822",
+    "name": "8822 FLUID",
+    "display": "8822 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "95-no",
+    "code": "95 NO",
+    "name": "95 NO",
+    "display": "95 NO",
+    "family": "auxiliaries",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "a-zxn",
+    "code": "A-ZXN",
+    "name": "A-ZXN",
+    "display": "A-ZXN",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ab-cons",
+    "code": "AB CON",
+    "name": "AB CONS",
+    "display": "AB Cons",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ab-30",
+    "code": "AB-30",
+    "name": "AB-30",
+    "display": "AB-30",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "acematt-ok-412",
+    "code": "ACEMAT",
+    "name": "ACEMATT OK 412",
+    "display": "Acematt OK 412",
+    "family": "auxiliaries",
+    "hsn": "3824",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "acetic-acid",
+    "code": "ACEACI",
+    "name": "ACETIC ACID",
+    "display": "Acetic Acid",
+    "family": "solvents",
+    "hsn": "2915",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "acid-slury",
+    "code": "ACISLU",
+    "name": "ACID SLURY",
+    "display": "Acid Slury",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "acrodet-136",
+    "code": "ACR136",
+    "name": "ACRODET 136",
+    "display": "Acrodet 136",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "acromer",
+    "code": "ACRO",
+    "name": "ACROMER",
+    "display": "Acromer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "af-13",
+    "code": "AF13",
+    "name": "AF-13",
+    "display": "AF-13",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "af-9",
+    "code": "AF9",
+    "name": "AF-9",
+    "display": "AF-9",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "afe-0050-antifoam-emulsion",
+    "code": "AFE50",
+    "name": "AFE-0050 ANTIFOAM EMULSION",
+    "display": "AFE-0050 Antifoam Emulsion",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "afe-700-antifoam",
+    "code": "AFE700",
+    "name": "AFE-700 ANTIFOAM",
+    "display": "AFE-700 Antifoam",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "alphox-200",
+    "code": "ALP200",
+    "name": "ALPHOX-200",
+    "display": "Alphox-200",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "altra-nv",
+    "code": "ALTRA",
+    "name": "ALTRA NV",
+    "display": "Altra NV",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "altra-soft",
+    "code": "ALTRA",
+    "name": "ALTRA SOFT",
+    "display": "Altra Soft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "am-3",
+    "code": "AM3",
+    "name": "AM-3",
+    "display": "AM-3",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "am-30",
+    "code": "AM30",
+    "name": "AM-30",
+    "display": "AM-30",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "amino-resin",
+    "code": "AMINO",
+    "name": "AMINO RESIN",
+    "display": "Amino Resin",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "amiton-scr",
+    "code": "AMITO",
+    "name": "AMITON SCR",
+    "display": "Amiton SCR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "amplify-ab-conc",
+    "code": "AMCONC",
+    "name": "AMPLIFY - AB CONC",
+    "display": "Amplify - AB CONC",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "amplify-cbrt",
+    "code": "AMPL",
+    "name": "AMPLIFY CBRT",
+    "display": "Amplify Cbrt",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ankitex-5105",
+    "code": "AN5105",
+    "name": "ANKITEX 5105",
+    "display": "Ankitex 5105",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-exi",
+    "code": "ANKEXI",
+    "name": "ANKITEX EXI",
+    "display": "Ankitex EXI",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-hl",
+    "code": "ANKIHL",
+    "name": "ANKITEX HL",
+    "display": "Ankitex HL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-td-100",
+    "code": "ANKI10",
+    "name": "ANKITEX TD-100",
+    "display": "Ankitex TD-100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-vxi",
+    "code": "ANKVXI",
+    "name": "ANKITEX VXI",
+    "display": "Ankitex VXI",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-ab",
+    "code": "ANKAB",
+    "name": "ANKITEX-AB",
+    "display": "Ankitex-AB",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-hla",
+    "code": "HLA",
+    "name": "ANKITEX-HLA",
+    "display": "Ankitex-HLA",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ankitex-latd",
+    "code": "LATD",
+    "name": "ANKITEX-LATD",
+    "display": "Ankitex-Latd",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "antifoam-emulsion",
+    "code": "ANTIFO",
+    "name": "ANTIFOAM EMULSION",
+    "display": "Antifoam Emulsion",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "antistatic-agents",
+    "code": "ANTIA",
+    "name": "ANTISTATIC AGENTS",
+    "display": "Antistatic Agents",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "antpil-cas-20",
+    "code": "ANCAS",
+    "name": "ANTPIL-CAS-20",
+    "display": "Antpil-CAS-20",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ap-8468-polymer",
+    "code": "8468",
+    "name": "AP-8468 POLYMER",
+    "display": "AP-8468 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "apcotex",
+    "code": "APCOTE",
+    "name": "APCOTEX",
+    "display": "Apcotex",
+    "family": "polymers",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "aqua-pms",
+    "code": "AQUA P",
+    "name": "AQUA PMS",
+    "display": "Aqua PMS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "aquaguard",
+    "code": "AQUA",
+    "name": "AQUAGUARD",
+    "display": "Aquaguard",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "aquasoft",
+    "code": "AQUASO",
+    "name": "AQUASOFT",
+    "display": "Aquasoft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "aquatex-pms",
+    "code": "AQUATE",
+    "name": "AQUATEX PMS",
+    "display": "Aquatex PMS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-catasoft-flw",
+    "code": "ARRONF",
+    "name": "ARRON CATASOFT FLW",
+    "display": "Arron Catasoft FLW",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-catasoft-uni",
+    "code": "ARRON",
+    "name": "ARRON CATASOFT UNI",
+    "display": "Arron Catasoft UNI",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-conova-ci",
+    "code": "ARRONC",
+    "name": "ARRON CONOVA CI",
+    "display": "Arron Conova CI",
+    "family": "auxiliaries",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-cowet-mca",
+    "code": "ARRCOW",
+    "name": "ARRON COWET MCA",
+    "display": "Arron Cowet MCA",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-cowet-rgn",
+    "code": "ARRCRG",
+    "name": "ARRON COWET RGN",
+    "display": "Arron Cowet RGN",
+    "family": "auxiliaries",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "arron-rif-conc",
+    "code": "ARRIF",
+    "name": "ARRON RIF CONC",
+    "display": "Arron RIF CONC",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "asc-1000",
+    "code": "ASC100",
+    "name": "ASC:1000",
+    "display": "ASC:1000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ase-90",
+    "code": "ASE",
+    "name": "ASE-90",
+    "display": "ASE-90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "aspl-rewet-ot-2645l",
+    "code": "AS2645",
+    "name": "ASPL REWET OT 2645L",
+    "display": "Aspl Rewet OT 2645L",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bam",
+    "code": "BAM",
+    "name": "BAM",
+    "display": "BAM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "base-oil",
+    "code": "BASOIL",
+    "name": "BASE OIL",
+    "display": "Base OIL",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "base-oil-kg",
+    "code": "BASOIL",
+    "name": "BASE OIL (KG)",
+    "display": "Base OIL (kg)",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "base-oil-150-kgs",
+    "code": "BAS150",
+    "name": "BASE OIL 150 (KGS)",
+    "display": "Base OIL 150 (kgs)",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "base-oil-hsb-2-cst",
+    "code": "BASE O",
+    "name": "BASE OIL HSB (2-CST)",
+    "display": "Base OIL HSB (2-Cst)",
+    "family": "silicones",
+    "hsn": "27101960",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "base-oil-hsb-150n",
+    "code": "BAS150",
+    "name": "BASE OIL HSB 150N",
+    "display": "Base OIL HSB 150N",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "baysilone-dhs-tp-3877",
+    "code": "BAYSIL",
+    "name": "BAYSILONE DHS TP-3877",
+    "display": "Baysilone DHS TP-3877",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "benzyl-alcohol",
+    "code": "BEN",
+    "name": "BENZYL ALCOHOL",
+    "display": "Benzyl Alcohol",
+    "family": "solvents",
+    "hsn": "2906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bf40",
+    "code": "BF40",
+    "name": "BF40",
+    "display": "BF40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bfa",
+    "code": "BFA",
+    "name": "BFA",
+    "display": "BFA",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder",
+    "code": "BIB",
+    "name": "BINDER",
+    "display": "Binder",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-1100",
+    "code": "BIN110",
+    "name": "BINDER 1100",
+    "display": "Binder 1100",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-3000",
+    "code": "BIND30",
+    "name": "BINDER 3000",
+    "display": "Binder 3000",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-9000",
+    "code": "BIN900",
+    "name": "BINDER 9000",
+    "display": "Binder 9000",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-aln",
+    "code": "BINALN",
+    "name": "BINDER ALN",
+    "display": "Binder ALN",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-fb502",
+    "code": "BINFB",
+    "name": "BINDER FB502",
+    "display": "Binder FB502",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-mfl-99",
+    "code": "BIND99",
+    "name": "BINDER MFL-99",
+    "display": "Binder MFL-99",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-sln",
+    "code": "BINSLN",
+    "name": "BINDER SLN",
+    "display": "Binder SLN",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "binder-spl",
+    "code": "BINSPL",
+    "name": "BINDER SPL",
+    "display": "Binder SPL",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bl-30",
+    "code": "BL30",
+    "name": "BL-30",
+    "display": "BL-30",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "blbk-30",
+    "code": "BLK30",
+    "name": "BLBK-30",
+    "display": "Blbk-30",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "blk-16",
+    "code": "BLK16",
+    "name": "BLK-16",
+    "display": "BLK-16",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "blk-30",
+    "code": "BLK30",
+    "name": "BLK-30",
+    "display": "BLK-30",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bloom-cb-p",
+    "code": "BLOOEX",
+    "name": "BLOOM CB-P",
+    "display": "Bloom CB-P",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bloom-ex",
+    "code": "BLOOM",
+    "name": "BLOOM EX",
+    "display": "Bloom EX",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "blue-ecosoft-c-803",
+    "code": "BLECO",
+    "name": "BLUE ECOSOFT C-803",
+    "display": "Blue Ecosoft C-803",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "blue-extrasoft-c-845",
+    "code": "BLE845",
+    "name": "BLUE EXTRASOFT C-845",
+    "display": "Blue Extrasoft C-845",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "blue-r-p",
+    "code": "BLUERP",
+    "name": "BLUE R/P",
+    "display": "Blue R/P",
+    "family": "auxiliaries",
+    "hsn": "39233090",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "bluesil-ecosoft-c-803",
+    "code": "BLUE80",
+    "name": "BLUESIL ECOSOFT C-803",
+    "display": "Bluesil Ecosoft C-803",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "bluesil-eml-21730",
+    "code": "BL2173",
+    "name": "BLUESIL EML 21730",
+    "display": "Bluesil EML 21730",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bluesil-fld-21645",
+    "code": "BLU216",
+    "name": "BLUESIL FLD 21645",
+    "display": "Bluesil FLD 21645",
+    "family": "silicones",
+    "hsn": "39100010",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bluesil-supersoft-c-910",
+    "code": "BLC910",
+    "name": "BLUESIL SUPERSOFT C-910",
+    "display": "Bluesil Supersoft C-910",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bluestar-amino-oil-as",
+    "code": "BLUSTA",
+    "name": "BLUESTAR AMINO OIL-AS",
+    "display": "Bluestar Amino OIL-AS",
+    "family": "silicones",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "body-sil-powder",
+    "code": "BODYSI",
+    "name": "BODY SIL POWDER",
+    "display": "Body SIL Powder",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "body-11",
+    "code": "BODY11",
+    "name": "BODY-11",
+    "display": "Body-11",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "body-20",
+    "code": "BODY20",
+    "name": "BODY-20",
+    "display": "Body-20",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bodysil",
+    "code": "BODYSI",
+    "name": "BODYSIL",
+    "display": "Bodysil",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "bondex-5290",
+    "code": "BO5290",
+    "name": "BONDEX 5290",
+    "display": "Bondex 5290",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bondex-5295",
+    "code": "BON529",
+    "name": "BONDEX 5295",
+    "display": "Bondex 5295",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bondex-t-580",
+    "code": "BONDTE",
+    "name": "BONDEX T 580",
+    "display": "Bondex T 580",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bondex-t-60",
+    "code": "BOND60",
+    "name": "BONDEX T 60",
+    "display": "Bondex T 60",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bou",
+    "code": "BOU",
+    "name": "BOU",
+    "display": "BOU",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bs-past",
+    "code": "BS PAS",
+    "name": "BS PAST",
+    "display": "BS Past",
+    "family": "polymers",
+    "hsn": "3905",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bs-55",
+    "code": "BS55",
+    "name": "BS-55",
+    "display": "BS-55",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "bs90",
+    "code": "BS90",
+    "name": "BS90",
+    "display": "BS90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "bsb",
+    "code": "BSB",
+    "name": "BSB",
+    "display": "BSB",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bsr",
+    "code": "BSR",
+    "name": "BSR",
+    "display": "BSR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "buf",
+    "code": "BUF",
+    "name": "BUF",
+    "display": "BUF",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "buff",
+    "code": "BUFF",
+    "name": "BUFF",
+    "display": "Buff",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "bulky-bond",
+    "code": "BULKY",
+    "name": "BULKY BOND",
+    "display": "Bulky Bond",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "butyl-acetate",
+    "code": "BUTACE",
+    "name": "BUTYL ACETATE",
+    "display": "Butyl Acetate",
+    "family": "solvents",
+    "hsn": "29153300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "butyl-acrylate",
+    "code": "BUAC",
+    "name": "BUTYL ACRYLATE",
+    "display": "Butyl Acrylate",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "butyl-cellosolve",
+    "code": "BUTY",
+    "name": "BUTYL CELLOSOLVE",
+    "display": "Butyl Cellosolve",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "butyl-glycol",
+    "code": "BUTGL",
+    "name": "BUTYL GLYCOL",
+    "display": "Butyl Glycol",
+    "family": "solvents",
+    "hsn": "2909",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "c-soft",
+    "code": "C SOFT",
+    "name": "C SOFT",
+    "display": "C Soft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "c-m-k",
+    "code": "CMK",
+    "name": "C.M.K",
+    "display": "C.m.k",
+    "family": "solvents",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "c-p-w",
+    "code": "CPW",
+    "name": "C.P.W",
+    "display": "C.p.w",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "carba",
+    "code": "CARBA",
+    "name": "CARBA",
+    "display": "Carba",
+    "family": "auxiliaries",
+    "hsn": "3205",
+    "unit": "pcs",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cas-20",
+    "code": "CAS-20",
+    "name": "CAS-20",
+    "display": "CAS-20",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "catasil-200",
+    "code": "CATAS",
+    "name": "CATASIL 200",
+    "display": "Catasil 200",
+    "family": "silicones",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "catasoft-cws",
+    "code": "CATASO",
+    "name": "CATASOFT CWS",
+    "display": "Catasoft CWS",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "catonic-softner",
+    "code": "CATONI",
+    "name": "CATONIC SOFTNER",
+    "display": "Catonic Softner",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "caustic-paste",
+    "code": "CASPE",
+    "name": "CAUSTIC PASTE",
+    "display": "Caustic Paste",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "cbrt",
+    "code": "CBRT",
+    "name": "CBRT",
+    "display": "Cbrt",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "cdr",
+    "code": "CDR",
+    "name": "CDR",
+    "display": "CDR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "celvolit-1506",
+    "code": "CE1506",
+    "name": "CELVOLIT 1506",
+    "display": "Celvolit 1506",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cfa-33",
+    "code": "CFA 33",
+    "name": "CFA 33",
+    "display": "CFA 33",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ch-800",
+    "code": "CH800",
+    "name": "CH-800",
+    "display": "CH-800",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "chemisoft-cs-20",
+    "code": "CS20",
+    "name": "CHEMISOFT CS-20",
+    "display": "Chemisoft CS-20",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "chiritex-50-plus",
+    "code": "CHIRI",
+    "name": "CHIRITEX 50 PLUS",
+    "display": "Chiritex 50 PLUS",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "chiritex-40",
+    "code": "CHI40",
+    "name": "CHIRITEX-40",
+    "display": "Chiritex-40",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "citric-acid",
+    "code": "CITRIC",
+    "name": "CITRIC ACID",
+    "display": "Citric Acid",
+    "family": "solvents",
+    "hsn": "29181400",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cizowet-tm",
+    "code": "CIZOWE",
+    "name": "CIZOWET TM",
+    "display": "Cizowet TM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "cla",
+    "code": "CLA",
+    "name": "CLA",
+    "display": "CLA",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cleantex-dla-108",
+    "code": "CLEANT",
+    "name": "CLEANTEX DLA-108",
+    "display": "Cleantex DLA-108",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "clx",
+    "code": "CLX",
+    "name": "CLX",
+    "display": "CLX",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cn-90",
+    "code": "CN90",
+    "name": "CN-90",
+    "display": "CN-90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cnz",
+    "code": "CNZ",
+    "name": "CNZ",
+    "display": "CNZ",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "comfortsil-c-845",
+    "code": "COM",
+    "name": "COMFORTSIL C-845",
+    "display": "Comfortsil C-845",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "comfortsil-c-910",
+    "code": "COM910",
+    "name": "COMFORTSIL C-910",
+    "display": "Comfortsil C-910",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "comfortsil-fld-l5015l-a2",
+    "code": "COMFL5",
+    "name": "COMFORTSIL FLD L5015L A2",
+    "display": "Comfortsil FLD L5015L A2",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "comfortsil-fld-t3030-a2",
+    "code": "COMF30",
+    "name": "COMFORTSIL FLD T3030 A2",
+    "display": "Comfortsil FLD T3030 A2",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "comfortsil-fld-t900-a2",
+    "code": "COMF90",
+    "name": "COMFORTSIL FLD T900 A2",
+    "display": "Comfortsil FLD T900 A2",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cotton-feel",
+    "code": "COTEEL",
+    "name": "COTTON FEEL",
+    "display": "Cotton Feel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cotton-feel-108",
+    "code": "CTFEEL",
+    "name": "COTTON FEEL 108",
+    "display": "Cotton Feel 108",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "cpc",
+    "code": "CPC",
+    "name": "CPC",
+    "display": "CPC",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "crush-touch",
+    "code": "CRUTOU",
+    "name": "CRUSH TOUCH",
+    "display": "Crush Touch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "crushfeel",
+    "code": "CRUSHF",
+    "name": "CRUSHFEEL",
+    "display": "Crushfeel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "css",
+    "code": "CSS",
+    "name": "CSS",
+    "display": "CSS",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ct-945",
+    "code": "CT945",
+    "name": "CT 945",
+    "display": "CT 945",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ct-wet-ot-liquid",
+    "code": "CTWET",
+    "name": "CT WET OT LIQUID",
+    "display": "CT WET OT Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ctd",
+    "code": "CTD",
+    "name": "CTD",
+    "display": "CTD",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ctf",
+    "code": "CTF",
+    "name": "CTF",
+    "display": "CTF",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "cyclohexanone",
+    "code": "CYCLO",
+    "name": "CYCLOHEXANONE",
+    "display": "Cyclohexanone",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dazzsoft-er-100",
+    "code": "DAZZER",
+    "name": "DAZZSOFT-ER 100",
+    "display": "Dazzsoft-ER 100",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dazzsoft-ultra",
+    "code": "DAZZUL",
+    "name": "DAZZSOFT-ULTRA",
+    "display": "Dazzsoft-Ultra",
+    "family": "softeners",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dbf",
+    "code": "DBF",
+    "name": "DBF",
+    "display": "DBF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dbf110",
+    "code": "DBF110",
+    "name": "DBF110",
+    "display": "DBF110",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dbo",
+    "code": "DBO",
+    "name": "DBO",
+    "display": "DBO",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dc-8800-polymer",
+    "code": "DC8800",
+    "name": "DC 8800 POLYMER",
+    "display": "DC 8800 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dc-toray-8650-fluid",
+    "code": "DCTORA",
+    "name": "DC TORAY 8650 FLUID",
+    "display": "DC Toray 8650 Fluid",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dc-r-fb-50-plus",
+    "code": "DCFB50",
+    "name": "DC(R) FB-50 PLUS",
+    "display": "Dc(r) FB-50 PLUS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dco-lube",
+    "code": "DCOLUB",
+    "name": "DCO-LUBE",
+    "display": "DCO-Lube",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "deformer",
+    "code": "DEFORM",
+    "name": "DEFORMER",
+    "display": "Deformer",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "deformer-oil",
+    "code": "DEFOR",
+    "name": "DEFORMER OIL",
+    "display": "Deformer OIL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "deformer-paste",
+    "code": "DEFORM",
+    "name": "DEFORMER PASTE",
+    "display": "Deformer Paste",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "demineralised-water",
+    "code": "DEMIN",
+    "name": "DEMINERALISED WATER",
+    "display": "Demineralised Water",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "L",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "denisilk-sp-100",
+    "code": "DENI",
+    "name": "DENISILK SP-100",
+    "display": "Denisilk SP-100",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dermasil",
+    "code": "DERMAS",
+    "name": "DERMASIL",
+    "display": "Dermasil",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "desizol-04",
+    "code": "DESI04",
+    "name": "DESIZOL:04",
+    "display": "DESIZOL:04",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "desizol-06",
+    "code": "DESI06",
+    "name": "DESIZOL:06",
+    "display": "DESIZOL:06",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "desizol-09",
+    "code": "DESI09",
+    "name": "DESIZOL:09",
+    "display": "DESIZOL:09",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "desizol-100",
+    "code": "DESI",
+    "name": "DESIZOL:100",
+    "display": "DESIZOL:100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "df40",
+    "code": "DF40",
+    "name": "DF40",
+    "display": "DF40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dft",
+    "code": "DFT",
+    "name": "DFT",
+    "display": "DFT",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dg-100",
+    "code": "DG-100",
+    "name": "DG-100",
+    "display": "DG-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dhs-tp-3877",
+    "code": "DHSTP",
+    "name": "DHS TP 3877",
+    "display": "DHS TP 3877",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "di-bibutayl-phalate-d-b-p",
+    "code": "DIBI",
+    "name": "DI BIBUTAYL PHALATE D.B.P",
+    "display": "DI Bibutayl Phalate D.b.p",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "di-ethylene-glycol",
+    "code": "DIETH",
+    "name": "DI-ETHYLENE GLYCOL",
+    "display": "DI-Ethylene Glycol",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "di-octyl-phthahlate",
+    "code": "DIOCPH",
+    "name": "DI-OCTYL PHTHAHLATE",
+    "display": "DI-Octyl Phthahlate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "di-acetone-alchohol",
+    "code": "DIACAL",
+    "name": "DI.ACETONE ALCHOHOL",
+    "display": "Di.acetone Alchohol",
+    "family": "solvents",
+    "hsn": "29144000",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dispersing-agent-liquid",
+    "code": "DILI",
+    "name": "DISPERSING AGENT-LIQUID",
+    "display": "Dispersing Agent-Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "distric",
+    "code": "DISTRI",
+    "name": "DISTRIC",
+    "display": "Distric",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dlm",
+    "code": "DLM",
+    "name": "DLM",
+    "display": "DLM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dlm-100",
+    "code": "DLM100",
+    "name": "DLM-100",
+    "display": "DLM-100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dlp",
+    "code": "DLP",
+    "name": "DLP",
+    "display": "DLP",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dn-318",
+    "code": "DN318",
+    "name": "DN-318",
+    "display": "DN-318",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dowanol-pm",
+    "code": "DOWANO",
+    "name": "DOWANOL PM",
+    "display": "Dowanol PM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dowsil-tm-mc-8251-polymer",
+    "code": "8251",
+    "name": "DOWSIL (TM) MC 8251 POLYMER",
+    "display": "Dowsil (tm) MC 8251 Polymer",
+    "family": "polymers",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dp-base-oil",
+    "code": "DPBASE",
+    "name": "DP BASE OIL",
+    "display": "DP Base OIL",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dpr",
+    "code": "DPR",
+    "name": "DPR",
+    "display": "DPR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "drapesof-bs-past",
+    "code": "DRAPE",
+    "name": "DRAPESOF BS PAST",
+    "display": "Drapesof BS Past",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dreamsoft",
+    "code": "DREAMS",
+    "name": "DREAMSOFT",
+    "display": "Dreamsoft",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dry-touch",
+    "code": "DRYTOU",
+    "name": "DRY TOUCH",
+    "display": "DRY Touch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dsr",
+    "code": "DSR",
+    "name": "DSR",
+    "display": "DSR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dsy-40",
+    "code": "DSY40",
+    "name": "DSY 40",
+    "display": "DSY 40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dsz",
+    "code": "DSZ",
+    "name": "DSZ",
+    "display": "DSZ",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "dsz-40",
+    "code": "DSZ 40",
+    "name": "DSZ 40",
+    "display": "DSZ 40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dx-100",
+    "code": "DX-100",
+    "name": "DX-100",
+    "display": "DX-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dye-lev-dm",
+    "code": "DYE LE",
+    "name": "DYE LEV DM",
+    "display": "DYE LEV DM",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dyeaux-d",
+    "code": "DYEAUX",
+    "name": "DYEAUX D",
+    "display": "Dyeaux D",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dyeaux-n",
+    "code": "DYEAUN",
+    "name": "DYEAUX-N",
+    "display": "Dyeaux-N",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dyelev-dadlp",
+    "code": "DYE",
+    "name": "DYELEV DADLP",
+    "display": "Dyelev Dadlp",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dyelev-dan",
+    "code": "DYEDAN",
+    "name": "DYELEV DAN",
+    "display": "Dyelev DAN",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dynal-fnx-146-50-c",
+    "code": "DYNAL",
+    "name": "DYNAL FNX 146 - 50 C",
+    "display": "Dynal FNX 146 - 50 C",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dynal-fnx-146-200-c",
+    "code": "DY200",
+    "name": "DYNAL FNX 146-200 C",
+    "display": "Dynal FNX 146-200 C",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "dynal-pdl-26-50-c",
+    "code": "DYNPDL",
+    "name": "DYNAL PDL 26 - 50 C",
+    "display": "Dynal PDL 26 - 50 C",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "e-oil",
+    "code": "EOIL",
+    "name": "E OIL",
+    "display": "E OIL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "L",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "em-405",
+    "code": "EM405",
+    "name": "EM 405",
+    "display": "EM 405",
+    "family": "polymers",
+    "hsn": "390512",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "em-502",
+    "code": "EM502",
+    "name": "EM 502",
+    "display": "EM 502",
+    "family": "polymers",
+    "hsn": "390512",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "em-1700",
+    "code": "EM1700",
+    "name": "EM-1700",
+    "display": "EM-1700",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "emul-e872",
+    "code": "EMUE82",
+    "name": "EMUL E872",
+    "display": "Emul E872",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "emulsifier-fibrol-tng-12",
+    "code": "EMUFIB",
+    "name": "EMULSIFIER FIBROL TNG-12",
+    "display": "Emulsifier Fibrol TNG-12",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ep100",
+    "code": "EP100",
+    "name": "EP100",
+    "display": "EP100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "epoxy-resin",
+    "code": "EPOXY",
+    "name": "EPOXY RESIN",
+    "display": "Epoxy Resin",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "esflon-xl",
+    "code": "ESFLON",
+    "name": "ESFLON-XL",
+    "display": "Esflon-XL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "esteem-16-ad",
+    "code": "ES16AD",
+    "name": "ESTEEM-16-AD",
+    "display": "Esteem-16-AD",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-16-af",
+    "code": "ES16",
+    "name": "ESTEEM-16-AF",
+    "display": "Esteem-16-AF",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-16-ag",
+    "code": "ES16AG",
+    "name": "ESTEEM-16-AG",
+    "display": "Esteem-16-AG",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-27-ad",
+    "code": "ES27AD",
+    "name": "ESTEEM-27-AD",
+    "display": "Esteem-27-AD",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-27-al",
+    "code": "ES27AL",
+    "name": "ESTEEM-27-AL",
+    "display": "Esteem-27-AL",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-27-ay",
+    "code": "ES27AY",
+    "name": "ESTEEM-27-AY",
+    "display": "Esteem-27-AY",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-34-af",
+    "code": "ESTEEM",
+    "name": "ESTEEM-34-AF",
+    "display": "Esteem-34-AF",
+    "family": "silicones",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "esteem-48-af",
+    "code": "ES48",
+    "name": "ESTEEM-48-AF",
+    "display": "Esteem-48-AF",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-48-afe",
+    "code": "ES48AF",
+    "name": "ESTEEM-48-AFE",
+    "display": "Esteem-48-AFE",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-48-ai",
+    "code": "ES48AI",
+    "name": "ESTEEM-48-AI",
+    "display": "Esteem-48-AI",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-48-al",
+    "code": "ES48AL",
+    "name": "ESTEEM-48-AL",
+    "display": "Esteem-48-AL",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "esteem-48-ay",
+    "code": "ESTE48",
+    "name": "ESTEEM-48-AY",
+    "display": "Esteem-48-AY",
+    "family": "silicones",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ethyle-acetate",
+    "code": "ETHAC",
+    "name": "ETHYLE ACETATE",
+    "display": "Ethyle Acetate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "evatex",
+    "code": "EVATEX",
+    "name": "EVATEX",
+    "display": "Evatex",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ewa",
+    "code": "EWA",
+    "name": "EWA",
+    "display": "EWA",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "excel-d",
+    "code": "EXCELD",
+    "name": "EXCEL-D",
+    "display": "Excel-D",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "exl",
+    "code": "EXL",
+    "name": "EXL",
+    "display": "EXL",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "exni",
+    "code": "EXNI",
+    "name": "EXNI",
+    "display": "Exni",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "f-rose-feel",
+    "code": "FROSE",
+    "name": "F ROSE FEEL",
+    "display": "F Rose Feel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fbol",
+    "code": "FBOL",
+    "name": "FBOL",
+    "display": "Fbol",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fgp-1306",
+    "code": "FGP130",
+    "name": "FGP 1306",
+    "display": "FGP 1306",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fgp-1312",
+    "code": "FGP131",
+    "name": "FGP 1312",
+    "display": "FGP 1312",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fgp-csl-3040",
+    "code": "FGP",
+    "name": "FGP CSL 3040",
+    "display": "FGP CSL 3040",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fgp-lpy-2037",
+    "code": "FGPLPY",
+    "name": "FGP LPY 2037",
+    "display": "FGP LPY 2037",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fi-14",
+    "code": "FI14",
+    "name": "FI-14",
+    "display": "FI-14",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fi-23",
+    "code": "FI23",
+    "name": "FI-23",
+    "display": "FI-23",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fi-43",
+    "code": "FI43",
+    "name": "FI-43",
+    "display": "FI-43",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fibrol-ef-25",
+    "code": "FIB25",
+    "name": "FIBROL EF-25",
+    "display": "Fibrol EF-25",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fibrol-oa-06",
+    "code": "FIB06",
+    "name": "FIBROL OA-06",
+    "display": "Fibrol OA-06",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fibrol-sp-20",
+    "code": "FIB20",
+    "name": "FIBROL SP-20",
+    "display": "Fibrol SP-20",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fibrol-sp-29",
+    "code": "FIB29",
+    "name": "FIBROL SP-29",
+    "display": "Fibrol SP-29",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fibrol-sp-30",
+    "code": "FIB30",
+    "name": "FIBROL SP-30",
+    "display": "Fibrol SP-30",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-877",
+    "code": "FIN877",
+    "name": "FINISH 877",
+    "display": "Finish 877",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-99",
+    "code": "FINI99",
+    "name": "FINISH 99",
+    "display": "Finish 99",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-bf",
+    "code": "FINISH",
+    "name": "FINISH BF",
+    "display": "Finish BF",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-ct-734-e",
+    "code": "FINI73",
+    "name": "FINISH CT 734 E",
+    "display": "Finish CT 734 E",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "finish-df",
+    "code": "DF",
+    "name": "FINISH DF",
+    "display": "Finish DF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-dx",
+    "code": "FINIDX",
+    "name": "FINISH DX",
+    "display": "Finish DX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "finish-el",
+    "code": "EL",
+    "name": "FINISH EL",
+    "display": "Finish EL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-j-70",
+    "code": "FINI70",
+    "name": "FINISH J 70",
+    "display": "Finish J 70",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-la",
+    "code": "LA",
+    "name": "FINISH LA",
+    "display": "Finish LA",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-mr",
+    "code": "FINIMR",
+    "name": "FINISH MR",
+    "display": "Finish MR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "finish-wr-301",
+    "code": "FIN301",
+    "name": "FINISH WR 301",
+    "display": "Finish WR 301",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "finish-zx-75",
+    "code": "FIZX75",
+    "name": "FINISH ZX-75",
+    "display": "Finish ZX-75",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fixcer",
+    "code": "FIXCER",
+    "name": "FIXCER",
+    "display": "Fixcer",
+    "family": "auxiliaries",
+    "hsn": "38090000",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fixer",
+    "code": "FIXER",
+    "name": "FIXER",
+    "display": "Fixer",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "floss",
+    "code": "FLOSS",
+    "name": "FLOSS",
+    "display": "Floss",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fluid-1000",
+    "code": "FL1000",
+    "name": "FLUID 1000",
+    "display": "Fluid 1000",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fluid-1000c",
+    "code": "FLUI10",
+    "name": "FLUID 1000C",
+    "display": "Fluid 1000C",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fluid-350",
+    "code": "FL350",
+    "name": "FLUID 350",
+    "display": "Fluid 350",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "formic-acid",
+    "code": "FORACI",
+    "name": "FORMIC ACID",
+    "display": "Formic Acid",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "fornax-w",
+    "code": "FORNAX",
+    "name": "FORNAX W",
+    "display": "Fornax W",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "fragnance-h-c",
+    "code": "FRAGNA",
+    "name": "FRAGNANCE H/C",
+    "display": "Fragnance H/C",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ge-50015",
+    "code": "GE5001",
+    "name": "GE-50015",
+    "display": "GE-50015",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "gsl-90",
+    "code": "GSL-90",
+    "name": "GSL-90",
+    "display": "GSL-90",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "gts",
+    "code": "GTS",
+    "name": "GTS",
+    "display": "GTS",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "h-e-s",
+    "code": "H E S",
+    "name": "H E S",
+    "display": "H E S",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "h-f",
+    "code": "HF",
+    "name": "H.F",
+    "display": "H.F",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hc-bsf502",
+    "code": "HCBSF",
+    "name": "HC BSF502",
+    "display": "HC BSF502",
+    "family": "polymers",
+    "hsn": "3905",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hc-sf-502",
+    "code": "HCSF50",
+    "name": "HC SF 502",
+    "display": "HC SF 502",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hedp",
+    "code": "HEDP",
+    "name": "HEDP",
+    "display": "Hedp",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hexamine",
+    "code": "HEXA",
+    "name": "HEXAMINE",
+    "display": "Hexamine",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hsl-40",
+    "code": "HSL-40",
+    "name": "HSL-40",
+    "display": "HSL-40",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hsl-90",
+    "code": "HSL-90",
+    "name": "HSL-90",
+    "display": "HSL-90",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hsncode",
+    "code": "HSNCD",
+    "name": "HSNCode",
+    "display": "HSNCode",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hydroxy",
+    "code": "HYDROX",
+    "name": "HYDROXY",
+    "display": "Hydroxy",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "hydrozen-peroxide",
+    "code": "HYDRO",
+    "name": "HYDROZEN PEROXIDE",
+    "display": "Hydrozen Peroxide",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "iccimol-eo-7",
+    "code": "ICI",
+    "name": "ICCIMOL EO-7",
+    "display": "Iccimol EO-7",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igepal-co-640-npe9-5",
+    "code": "IG95",
+    "name": "IGEPAL CO-640 (NPE9.5)",
+    "display": "Igepal CO-640 (NPE9.5)",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsol-12026-e",
+    "code": "IG1202",
+    "name": "IGSOL 12026 E",
+    "display": "Igsol 12026 E",
+    "family": "auxiliaries",
+    "hsn": "2909",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "igsol-12026-e-glycol-ether",
+    "code": "IGSOL",
+    "name": "IGSOL 12026 E (GLYCOL ETHER)",
+    "display": "Igsol 12026 E (glycol Ether)",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsol-12026e",
+    "code": "IGSOL",
+    "name": "IGSOL-12026E",
+    "display": "Igsol-12026E",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "igsurf-3040",
+    "code": "IG3040",
+    "name": "IGSURF 3040",
+    "display": "Igsurf 3040",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsurf-3175",
+    "code": "IG3175",
+    "name": "IGSURF-3175",
+    "display": "Igsurf-3175",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsurf-3180",
+    "code": "IGSURF",
+    "name": "IGSURF-3180",
+    "display": "Igsurf-3180",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsurf-3610me",
+    "code": "IG3610",
+    "name": "IGSURF-3610ME",
+    "display": "Igsurf-3610ME",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "igsurf-4503",
+    "code": "IG4503",
+    "name": "IGSURF-4503",
+    "display": "Igsurf-4503",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "in-can-protek-im-15",
+    "code": "INCAN",
+    "name": "IN-CAN PROTEK IM 15",
+    "display": "IN-CAN Protek IM 15",
+    "family": "auxiliaries",
+    "hsn": "2942",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "inacap-2010",
+    "code": "INACAP",
+    "name": "INACAP 2010",
+    "display": "Inacap 2010",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "industrial-power-oil",
+    "code": "INPOL",
+    "name": "INDUSTRIAL POWER OIL",
+    "display": "Industrial Power OIL",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ipa",
+    "code": "IPA",
+    "name": "IPA",
+    "display": "IPA",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "isf2000",
+    "code": "ISF200",
+    "name": "ISF2000",
+    "display": "ISF2000",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "jedy-bf",
+    "code": "JEDYBF",
+    "name": "JEDY BF",
+    "display": "Jedy BF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "jedy-soft",
+    "code": "JEDSOF",
+    "name": "JEDY SOFT",
+    "display": "Jedy Soft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "jedysil-o",
+    "code": "JEDSIL",
+    "name": "JEDYSIL O",
+    "display": "Jedysil O",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "jnasil-rx",
+    "code": "JNASIL",
+    "name": "JNASIL RX",
+    "display": "Jnasil RX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "kdn",
+    "code": "KDN",
+    "name": "KDN",
+    "display": "KDN",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "kf-8709z",
+    "code": "KF8709",
+    "name": "KF-8709Z",
+    "display": "KF-8709Z",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "kf-8710z",
+    "code": "KF8710",
+    "name": "KF-8710Z",
+    "display": "KF-8710Z",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "kl-01",
+    "code": "KL01",
+    "name": "KL-01",
+    "display": "KL-01",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "kleen-dnsr",
+    "code": "KLEDNS",
+    "name": "KLEEN-DNSR",
+    "display": "Kleen-Dnsr",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ks-1000",
+    "code": "KS1000",
+    "name": "KS-1000",
+    "display": "KS-1000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ks40",
+    "code": "KS40",
+    "name": "KS40",
+    "display": "KS40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "kspl-hq-90",
+    "code": "KSPL",
+    "name": "KSPL HQ-90",
+    "display": "Kspl HQ-90",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "kvs",
+    "code": "KVS",
+    "name": "KVS",
+    "display": "KVS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "la-100",
+    "code": "LA-100",
+    "name": "LA-100",
+    "display": "LA-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "la30",
+    "code": "LA30",
+    "name": "LA30",
+    "display": "LA30",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "la33",
+    "code": "LA33",
+    "name": "LA33",
+    "display": "LA33",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "labsa-90-acid-slurry",
+    "code": "LAB",
+    "name": "LABSA 90% (ACID SLURRY)",
+    "display": "Labsa 90% (acid Slurry)",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "laffonics-mb-060",
+    "code": "LAFF",
+    "name": "LAFFONICS-MB-060",
+    "display": "Laffonics-MB-060",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lanotex",
+    "code": "LANOTE",
+    "name": "LANOTEX",
+    "display": "Lanotex",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "m",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "laqure",
+    "code": "LAQU",
+    "name": "LAQURE",
+    "display": "Laqure",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "laqure-r",
+    "code": "LAQU",
+    "name": "LAQURE-R",
+    "display": "Laqure-R",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lata-unilevel-sc",
+    "code": "LATA U",
+    "name": "LATA UNILEVEL-SC",
+    "display": "Lata Unilevel-SC",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lbs-100",
+    "code": "LBS-10",
+    "name": "LBS-100",
+    "display": "LBS-100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lbsa-90",
+    "code": "LABSA",
+    "name": "LBSA 90%",
+    "display": "Lbsa 90%",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "ldm",
+    "code": "LDM",
+    "name": "LDM",
+    "display": "LDM",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "le-80",
+    "code": "LE80",
+    "name": "LE-80",
+    "display": "LE-80",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lean-soft",
+    "code": "LEAN S",
+    "name": "LEAN SOFT",
+    "display": "Lean Soft",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lenotax",
+    "code": "LENOTA",
+    "name": "LENOTAX",
+    "display": "Lenotax",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lenotex",
+    "code": "LENOTE",
+    "name": "LENOTEX",
+    "display": "Lenotex",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "levaling-ld",
+    "code": "LEAVLD",
+    "name": "LEVALING LD",
+    "display": "Levaling LD",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "liampex-rdl",
+    "code": "LIAMMP",
+    "name": "LIAMPEX RDL",
+    "display": "Liampex RDL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lianix-cx-135",
+    "code": "LIACX",
+    "name": "LIANIX CX-135",
+    "display": "Lianix CX-135",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "light-liquid-paraffin",
+    "code": "LIGLI",
+    "name": "LIGHT LIQUID PARAFFIN",
+    "display": "Light Liquid Paraffin",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "L",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "linearn-alkly-benzene",
+    "code": "LINEAR",
+    "name": "LINEARN ALKLY BENZENE",
+    "display": "Linearn Alkly Benzene",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "liquid-tartaric-acid",
+    "code": "LITART",
+    "name": "LIQUID TARTARIC ACID",
+    "display": "Liquid Tartaric Acid",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "liscrof-2mpx",
+    "code": "LISCRO",
+    "name": "LISCROF 2MPX",
+    "display": "Liscrof 2MPX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lizaline-ldm",
+    "code": "LIZALI",
+    "name": "LIZALINE LDM",
+    "display": "Lizaline LDM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lk-asfr-35",
+    "code": "LK35",
+    "name": "LK ASFR 35",
+    "display": "LK Asfr 35",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lk-crx-502",
+    "code": "LK502",
+    "name": "LK CRX 502",
+    "display": "LK CRX 502",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lk-ems-5110",
+    "code": "LK5110",
+    "name": "LK EMS 5110",
+    "display": "LK EMS 5110",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lk-htf",
+    "code": "LKHTF",
+    "name": "LK HTF",
+    "display": "LK HTF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lk-em-60",
+    "code": "LKEM60",
+    "name": "LK-EM 60",
+    "display": "LK-EM 60",
+    "family": "auxiliaries",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "llp",
+    "code": "LLP",
+    "name": "LLP",
+    "display": "LLP",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ln-80",
+    "code": "LN80",
+    "name": "LN-80",
+    "display": "LN-80",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ls30",
+    "code": "LS30",
+    "name": "LS30",
+    "display": "LS30",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lt-90",
+    "code": "LT-90",
+    "name": "LT-90",
+    "display": "LT-90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lube-20",
+    "code": "LUBE20",
+    "name": "LUBE 20",
+    "display": "Lube 20",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lube20",
+    "code": "LUBE20",
+    "name": "LUBE20",
+    "display": "LUBE20",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lutensol-ft-to-8",
+    "code": "LUT8",
+    "name": "LUTENSOL FT TO 8",
+    "display": "Lutensol FT TO 8",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lutensol-to-6",
+    "code": "LUTE",
+    "name": "LUTENSOL TO 6",
+    "display": "Lutensol TO 6",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lutensol-to-8",
+    "code": "LUTE8",
+    "name": "LUTENSOL TO 8",
+    "display": "Lutensol TO 8",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lutensol-xl-50",
+    "code": "LUTE50",
+    "name": "LUTENSOL XL 50",
+    "display": "Lutensol XL 50",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lutensol-xl-80",
+    "code": "LUXL80",
+    "name": "LUTENSOL XL 80",
+    "display": "Lutensol XL 80",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lx-33",
+    "code": "LX-33",
+    "name": "LX-33",
+    "display": "LX-33",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "lx33",
+    "code": "LX33",
+    "name": "LX33",
+    "display": "LX33",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "lxi",
+    "code": "LXI",
+    "name": "LXI",
+    "display": "LXI",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "magnasoft-88",
+    "code": "MAG88",
+    "name": "MAGNASOFT 88",
+    "display": "Magnasoft 88",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "magnasoft-915",
+    "code": "MAG915",
+    "name": "MAGNASOFT 915",
+    "display": "Magnasoft 915",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "magnasoft-derma",
+    "code": "MAGDER",
+    "name": "MAGNASOFT DERMA",
+    "display": "Magnasoft Derma",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "magnasoft-hssd",
+    "code": "MAGHSS",
+    "name": "MAGNASOFT HSSD",
+    "display": "Magnasoft Hssd",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "magnasoft-jss",
+    "code": "MAGJSS",
+    "name": "MAGNASOFT JSS",
+    "display": "Magnasoft JSS",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "magnasoft-ops",
+    "code": "MAGOPS",
+    "name": "MAGNASOFT OPS",
+    "display": "Magnasoft OPS",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "magnasoft-srs",
+    "code": "MAGSRS",
+    "name": "MAGNASOFT SRS",
+    "display": "Magnasoft SRS",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "maleic-anhydride",
+    "code": "MALEIC",
+    "name": "MALEIC ANHYDRIDE",
+    "display": "Maleic Anhydride",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "max",
+    "code": "MAX",
+    "name": "MAX",
+    "display": "MAX",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "max-2",
+    "code": "MAX2",
+    "name": "MAX-2",
+    "display": "MAX-2",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "maxsil-plus",
+    "code": "MAXSIL",
+    "name": "MAXSIL PLUS",
+    "display": "Maxsil PLUS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "maxsil-100",
+    "code": "MAXSI1",
+    "name": "MAXSIL-100",
+    "display": "Maxsil-100",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "mb-100",
+    "code": "MB100",
+    "name": "MB 100",
+    "display": "MB 100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "mbx-emulsion",
+    "code": "MBX",
+    "name": "MBX EMULSION",
+    "display": "MBX Emulsion",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "mc-8251-polymer",
+    "code": "MC8251",
+    "name": "MC-8251 POLYMER",
+    "display": "MC-8251 Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "meghnasoft-ops",
+    "code": "MEGHNA",
+    "name": "MEGHNASOFT OPS",
+    "display": "Meghnasoft OPS",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "met-grip-9",
+    "code": "MET GR",
+    "name": "MET GRIP-9",
+    "display": "MET Grip-9",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metasil",
+    "code": "METASI",
+    "name": "METASIL",
+    "display": "Metasil",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metasil-100",
+    "code": "METASI",
+    "name": "METASIL 100",
+    "display": "Metasil 100",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "methyl-salicylate",
+    "code": "METHYL",
+    "name": "METHYL SALICYLATE",
+    "display": "Methyl Salicylate",
+    "family": "solvents",
+    "hsn": "2915",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-306",
+    "code": "MER306",
+    "name": "METROARK 306",
+    "display": "Metroark 306",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-30",
+    "code": "MET30",
+    "name": "METROARK AM 30",
+    "display": "Metroark AM 30",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-15",
+    "code": "AM15",
+    "name": "METROARK AM-15",
+    "display": "Metroark AM-15",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-3",
+    "code": "METAM3",
+    "name": "METROARK AM-3",
+    "display": "Metroark AM-3",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "metroark-am-3-silicone-fluid",
+    "code": "AM3",
+    "name": "METROARK AM-3 SILICONE FLUID",
+    "display": "Metroark AM-3 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-7-silicone-fluid",
+    "code": "AM7",
+    "name": "METROARK AM-7 SILICONE FLUID",
+    "display": "Metroark AM-7 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-8-silicone-fluid",
+    "code": "AM8",
+    "name": "METROARK AM-8 SILICONE FLUID",
+    "display": "Metroark AM-8 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-9-silicone-fluid",
+    "code": "AM9",
+    "name": "METROARK AM-9 SILICONE FLUID",
+    "display": "Metroark AM-9 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "metroark-am-928-silicone-fluid",
+    "code": "AM928",
+    "name": "METROARK AM-928 SILICONE FLUID",
+    "display": "Metroark AM-928 Silicone Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "mfw",
+    "code": "MFW",
+    "name": "MFW",
+    "display": "MFW",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "microsil",
+    "code": "MICROS",
+    "name": "MICROSIL",
+    "display": "Microsil",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "mix-solvent",
+    "code": "MIX",
+    "name": "MIX SOLVENT",
+    "display": "MIX Solvent",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "modfinish-75",
+    "code": "MODF75",
+    "name": "MODFINISH 75",
+    "display": "Modfinish 75",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfinish-dx",
+    "code": "MODFIN",
+    "name": "MODFINISH DX",
+    "display": "Modfinish DX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfinish-xd",
+    "code": "MODFXD",
+    "name": "MODFINISH XD",
+    "display": "Modfinish XD",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-1001",
+    "code": "MO1001",
+    "name": "MODFLUID KL 1001",
+    "display": "Modfluid KL 1001",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-1003",
+    "code": "MO1003",
+    "name": "MODFLUID KL 1003",
+    "display": "Modfluid KL 1003",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-1030",
+    "code": "MO1030",
+    "name": "MODFLUID KL 1030",
+    "display": "Modfluid KL 1030",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-2017",
+    "code": "MO2017",
+    "name": "MODFLUID KL 2017",
+    "display": "Modfluid KL 2017",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-3803",
+    "code": "MO3803",
+    "name": "MODFLUID KL 3803",
+    "display": "Modfluid KL 3803",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-4730",
+    "code": "MO4703",
+    "name": "MODFLUID KL 4730",
+    "display": "Modfluid KL 4730",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-5015",
+    "code": "MO5015",
+    "name": "MODFLUID KL 5015",
+    "display": "Modfluid KL 5015",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-8417",
+    "code": "MOD841",
+    "name": "MODFLUID KL 8417",
+    "display": "Modfluid KL 8417",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-909",
+    "code": "MO909",
+    "name": "MODFLUID KL 909",
+    "display": "Modfluid KL 909",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modfluid-kl-8290",
+    "code": "MO8290",
+    "name": "MODFLUID KL-8290",
+    "display": "Modfluid KL-8290",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modscour-xnl",
+    "code": "MODSXL",
+    "name": "MODSCOUR XNL",
+    "display": "Modscour XNL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "modstiff-super",
+    "code": "MODSIF",
+    "name": "MODSTIFF SUPER",
+    "display": "Modstiff Super",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "mro-1000",
+    "code": "MRO100",
+    "name": "MRO 1000",
+    "display": "MRO 1000",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "mro-350",
+    "code": "MRO350",
+    "name": "MRO 350",
+    "display": "MRO 350",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "n-butanol",
+    "code": "N BUTA",
+    "name": "N BUTANOL",
+    "display": "N Butanol",
+    "family": "solvents",
+    "hsn": "29051300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "n-p-9-5",
+    "code": "NP9.5",
+    "name": "N P 9.5",
+    "display": "N P 9.5",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "n-octanol",
+    "code": "NOCT",
+    "name": "N-OCTANOL",
+    "display": "N-Octanol",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "na-30",
+    "code": "NA-30",
+    "name": "NA-30",
+    "display": "NA-30",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "m",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "navdeelose-t",
+    "code": "NAVDEE",
+    "name": "NAVDEELOSE-T",
+    "display": "Navdeelose-T",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "nbs",
+    "code": "NBSNBS",
+    "name": "NBS",
+    "display": "NBS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "nebupil-cas",
+    "code": "NEBU",
+    "name": "NEBUPIL CAS",
+    "display": "Nebupil CAS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "neozapon-081",
+    "code": "081",
+    "name": "NEOZAPON 081",
+    "display": "Neozapon 081",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "neozapon-yellow",
+    "code": "NEYELL",
+    "name": "NEOZAPON YELLOW",
+    "display": "Neozapon Yellow",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "nevalin-nc",
+    "code": "NEVALI",
+    "name": "NEVALIN-NC",
+    "display": "Nevalin-NC",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "new-tdf",
+    "code": "NEW TD",
+    "name": "NEW TDF",
+    "display": "NEW TDF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "nf40",
+    "code": "NF40",
+    "name": "NF40",
+    "display": "NF40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "nf42",
+    "code": "NF42",
+    "name": "NF42",
+    "display": "NF42",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "nfs",
+    "code": "NFS",
+    "name": "NFS",
+    "display": "NFS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ninol-c-5",
+    "code": "NINOL",
+    "name": "NINOL C-5",
+    "display": "Ninol C-5",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "niramol-ds",
+    "code": "NIRMAO",
+    "name": "NIRAMOL-DS",
+    "display": "Niramol-DS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "nks",
+    "code": "NKS",
+    "name": "NKS",
+    "display": "NKS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "noigen-hes",
+    "code": "NOIHES",
+    "name": "NOIGEN HES",
+    "display": "Noigen HES",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "noigen-re-610-a",
+    "code": "NOIRE",
+    "name": "NOIGEN RE-610(A)",
+    "display": "Noigen RE-610(A)",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "noigen-ses",
+    "code": "NOIGEN",
+    "name": "NOIGEN SES",
+    "display": "Noigen SES",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "noigen-wse",
+    "code": "NOIWSE",
+    "name": "NOIGEN WSE",
+    "display": "Noigen WSE",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "o-t-liquid",
+    "code": "OT",
+    "name": "O T LIQUID",
+    "display": "O T Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "o-t-paste",
+    "code": "OTPAS",
+    "name": "O T PASTE",
+    "display": "O T Paste",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "oa-5",
+    "code": "OA5",
+    "name": "OA:5",
+    "display": "OA:5",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "obc",
+    "code": "OBCOBC",
+    "name": "OBC",
+    "display": "OBC",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "m",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "obs",
+    "code": "OBS",
+    "name": "OBS",
+    "display": "OBS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "octa-soft-170",
+    "code": "OCTA S",
+    "name": "OCTA SOFT 170",
+    "display": "Octa Soft 170",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "octanol",
+    "code": "OCT",
+    "name": "OCTANOL",
+    "display": "Octanol",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "oxalic-acid",
+    "code": "OXALIC",
+    "name": "OXALIC ACID",
+    "display": "Oxalic Acid",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "p-b-i",
+    "code": "PBI",
+    "name": "P B I",
+    "display": "P B I",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "p-m-s-100",
+    "code": "PMS100",
+    "name": "P M S-100",
+    "display": "P M S-100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "p-s-180",
+    "code": "PS180",
+    "name": "P S-180",
+    "display": "P S-180",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "packe",
+    "code": "PACKE",
+    "name": "PACKE",
+    "display": "Packe",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "parafin-oil",
+    "code": "PARAFI",
+    "name": "PARAFIN OIL",
+    "display": "Parafin OIL",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "parl-soft-50",
+    "code": "PARL S",
+    "name": "PARL SOFT 50",
+    "display": "Parl Soft 50",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-2070",
+    "code": "PC2070",
+    "name": "PC-2070",
+    "display": "PC-2070",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-35",
+    "code": "PC35",
+    "name": "PC-35",
+    "display": "PC-35",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pc-451",
+    "code": "PC451",
+    "name": "PC-451",
+    "display": "PC-451",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-503",
+    "code": "PC503",
+    "name": "PC-503",
+    "display": "PC-503",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pc-60",
+    "code": "PC60",
+    "name": "PC-60",
+    "display": "PC-60",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-60-pdf",
+    "code": "PC60",
+    "name": "PC-60 (PDF)",
+    "display": "PC-60 (pdf)",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pc-can",
+    "code": "PCCAN",
+    "name": "PC-CAN",
+    "display": "PC-CAN",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-emx",
+    "code": "PCEMX",
+    "name": "PC-EMX",
+    "display": "PC-EMX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pc-ex",
+    "code": "PCEX",
+    "name": "PC-EX",
+    "display": "PC-EX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pcdr",
+    "code": "PCDR",
+    "name": "PCDR",
+    "display": "Pcdr",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pcnl",
+    "code": "PCNL",
+    "name": "PCNL",
+    "display": "Pcnl",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pdf-60",
+    "code": "PDF60",
+    "name": "PDF-60",
+    "display": "PDF-60",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pdl",
+    "code": "PDL",
+    "name": "PDL",
+    "display": "PDL",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pdl-2000",
+    "code": "PDL",
+    "name": "PDL-2000",
+    "display": "PDL-2000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pdl2000",
+    "code": "PDL200",
+    "name": "PDL2000",
+    "display": "PDL2000",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "perl-soft-50",
+    "code": "PERL S",
+    "name": "PERL SOFT 50",
+    "display": "Perl Soft 50",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "perlsoft-50",
+    "code": "PERLSO",
+    "name": "PERLSOFT -50",
+    "display": "Perlsoft -50",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "peso-7800",
+    "code": "PES780",
+    "name": "PESO 7800",
+    "display": "Peso 7800",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "peso-8000",
+    "code": "8000",
+    "name": "PESO 8000",
+    "display": "Peso 8000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "peso-8500",
+    "code": "PESO",
+    "name": "PESO 8500",
+    "display": "Peso 8500",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pf90",
+    "code": "PF90",
+    "name": "PF90",
+    "display": "PF90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "phenol",
+    "code": "PHENOL",
+    "name": "PHENOL",
+    "display": "Phenol",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "pidicryl-binder-n060",
+    "code": "PIDIC",
+    "name": "PIDICRYL BINDER N060",
+    "display": "Pidicryl Binder N060",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pine-oil",
+    "code": "PINEOI",
+    "name": "PINE OIL",
+    "display": "Pine OIL",
+    "family": "auxiliaries",
+    "hsn": "3805",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pitch-feel",
+    "code": "PITCH",
+    "name": "PITCH FEEL",
+    "display": "Pitch Feel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pms-100",
+    "code": "PMS-10",
+    "name": "PMS-100",
+    "display": "PMS-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "poe",
+    "code": "POE",
+    "name": "POE",
+    "display": "POE",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "poe-dt-110",
+    "code": "POEDT",
+    "name": "POE DT 110",
+    "display": "POE DT 110",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "poe-lf-900",
+    "code": "POELF",
+    "name": "POE LF 900",
+    "display": "POE LF 900",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "poe-12-tridecyl-alcohol",
+    "code": "POE",
+    "name": "POE(12) TRIDECYL ALCOHOL",
+    "display": "POE(12) Tridecyl Alcohol",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "poleysol-activa-48",
+    "code": "POLEYS",
+    "name": "POLEYSOL ACTIVA 48%",
+    "display": "Poleysol Activa 48%",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "polybest-940",
+    "code": "POL940",
+    "name": "POLYBEST 940",
+    "display": "Polybest 940",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polybond",
+    "code": "POLYBO",
+    "name": "POLYBOND",
+    "display": "Polybond",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "polymeg-6000",
+    "code": "POL600",
+    "name": "POLYMEG 6000",
+    "display": "Polymeg 6000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polymer",
+    "code": "POLYME",
+    "name": "POLYMER",
+    "display": "Polymer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polymer-s",
+    "code": "POLMER",
+    "name": "POLYMER-S",
+    "display": "Polymer-S",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polyrinse-2",
+    "code": "POLRIN",
+    "name": "POLYRINSE-2",
+    "display": "Polyrinse-2",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polysol",
+    "code": "POLYSO",
+    "name": "POLYSOL",
+    "display": "Polysol",
+    "family": "polymers",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polytex-1040",
+    "code": "POLY10",
+    "name": "POLYTEX-1040",
+    "display": "Polytex-1040",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "polyvinyl-alcohol",
+    "code": "POLYAL",
+    "name": "POLYVINYL ALCOHOL",
+    "display": "Polyvinyl Alcohol",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powder-feel",
+    "code": "POWDEF",
+    "name": "POWDER FEEL",
+    "display": "Powder Feel",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "power-feel-50",
+    "code": "POWER",
+    "name": "POWER FEEL-50",
+    "display": "Power Feel-50",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "power-fluid-999",
+    "code": "POW999",
+    "name": "POWER FLUID 999",
+    "display": "Power Fluid 999",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "power-soft-90",
+    "code": "POWER",
+    "name": "POWER SOFT 90",
+    "display": "Power Soft 90",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powerbounce",
+    "code": "POWERB",
+    "name": "POWERBOUNCE",
+    "display": "Powerbounce",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersil-sps-40",
+    "code": "POWE40",
+    "name": "POWERSIL SPS-40",
+    "display": "Powersil SPS-40",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersil-sps-50",
+    "code": "POWESP",
+    "name": "POWERSIL SPS-50",
+    "display": "Powersil SPS-50",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersil-910",
+    "code": "PWERSI",
+    "name": "POWERSIL-910",
+    "display": "Powersil-910",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersil-ssxf",
+    "code": "PWERSS",
+    "name": "POWERSIL-SSXF",
+    "display": "Powersil-Ssxf",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersoft",
+    "code": "POWERS",
+    "name": "POWERSOFT",
+    "display": "Powersoft",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "powersoft-180-m",
+    "code": "POW180",
+    "name": "POWERSOFT 180 M",
+    "display": "Powersoft 180 M",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "powersoft-180m",
+    "code": "POW180",
+    "name": "POWERSOFT 180M",
+    "display": "Powersoft 180M",
+    "family": "softeners",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "powersoft-4960",
+    "code": "POWE49",
+    "name": "POWERSOFT 4960",
+    "display": "Powersoft 4960",
+    "family": "softeners",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "preventol-d7",
+    "code": "PREVD7",
+    "name": "PREVENTOL D7",
+    "display": "Preventol D7",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "prime-soft",
+    "code": "PRIME",
+    "name": "PRIME SOFT",
+    "display": "Prime Soft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "prime-touch",
+    "code": "PRIME",
+    "name": "PRIME TOUCH",
+    "display": "Prime Touch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "product-dx",
+    "code": "PRODDX",
+    "name": "PRODUCT DX",
+    "display": "Product DX",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "product-pe",
+    "code": "PROPE",
+    "name": "PRODUCT PE",
+    "display": "Product PE",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "product-lfr-80",
+    "code": "LFR80",
+    "name": "PRODUCT-LFR-80",
+    "display": "Product-LFR-80",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "product-tp-25",
+    "code": "TP25",
+    "name": "PRODUCT-TP-25",
+    "display": "Product-TP-25",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "product-tp-30",
+    "code": "PROTP3",
+    "name": "PRODUCT-TP-30",
+    "display": "Product-TP-30",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "prolube-180",
+    "code": "PROLUB",
+    "name": "PROLUBE-180",
+    "display": "Prolube-180",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "prolube-lf",
+    "code": "PROLF",
+    "name": "PROLUBE-LF",
+    "display": "Prolube-LF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "prolube-lt",
+    "code": "PROLT",
+    "name": "PROLUBE-LT",
+    "display": "Prolube-LT",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "prosoft-203",
+    "code": "PROSOF",
+    "name": "PROSOFT 203",
+    "display": "Prosoft 203",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "prossoft-203",
+    "code": "PROSSO",
+    "name": "PROSSOFT-203",
+    "display": "Prossoft-203",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pu-resin-soft",
+    "code": "PU",
+    "name": "PU RESIN SOFT",
+    "display": "PU Resin Soft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "puf",
+    "code": "PUF",
+    "name": "PUF",
+    "display": "PUF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion",
+    "code": "PVA",
+    "name": "PVA EMULSION",
+    "display": "PVA Emulsion",
+    "family": "polymers",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion-dg",
+    "code": "PVADG",
+    "name": "PVA EMULSION-DG",
+    "display": "PVA Emulsion-DG",
+    "family": "polymers",
+    "hsn": "3905",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion-nj-405",
+    "code": "PVA405",
+    "name": "PVA EMULSION-NJ 405",
+    "display": "PVA Emulsion-NJ 405",
+    "family": "polymers",
+    "hsn": "3905",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion-nj-502",
+    "code": "PVA502",
+    "name": "PVA EMULSION-NJ 502",
+    "display": "PVA Emulsion-NJ 502",
+    "family": "polymers",
+    "hsn": "3805",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion-nj-5022",
+    "code": "PVA522",
+    "name": "PVA EMULSION-NJ 5022",
+    "display": "PVA Emulsion-NJ 5022",
+    "family": "polymers",
+    "hsn": "3805",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pva-emulsion-nj-504",
+    "code": "PVA504",
+    "name": "PVA EMULSION-NJ 504",
+    "display": "PVA Emulsion-NJ 504",
+    "family": "polymers",
+    "hsn": "3905",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "pvc-resin",
+    "code": "PVCRES",
+    "name": "PVC RESIN",
+    "display": "PVC Resin",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "qs-40",
+    "code": "QS40",
+    "name": "QS-40",
+    "display": "QS-40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "qtex-em",
+    "code": "QTEX",
+    "name": "QTEX EM",
+    "display": "Qtex EM",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "quickcol-llc",
+    "code": "QUICK",
+    "name": "QUICKCOL LLC",
+    "display": "Quickcol LLC",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "r-base-oil-sn-150",
+    "code": "RBASOI",
+    "name": "R BASE OIL SN 150",
+    "display": "R Base OIL SN 150",
+    "family": "silicones",
+    "hsn": "2710",
+    "unit": "L",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rajnonic-eal",
+    "code": "RAEAL",
+    "name": "RAJNONIC EAL",
+    "display": "Rajnonic EAL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rajnonic-lp-400",
+    "code": "RA400",
+    "name": "RAJNONIC LP 400",
+    "display": "Rajnonic LP 400",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ran-5000",
+    "code": "RAN500",
+    "name": "RAN 5000",
+    "display": "RAN 5000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rasotex-dry-70",
+    "code": "RASO",
+    "name": "RASOTEX DRY 70",
+    "display": "Rasotex DRY 70",
+    "family": "auxiliaries",
+    "hsn": "38099180",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rc-30",
+    "code": "RC30",
+    "name": "RC-30",
+    "display": "RC-30",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "reactive-softner",
+    "code": "REACTI",
+    "name": "REACTIVE SOFTNER",
+    "display": "Reactive Softner",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rec-ipa",
+    "code": "RECIPA",
+    "name": "REC.IPA",
+    "display": "Rec.ipa",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "recover-edc",
+    "code": "REEDC",
+    "name": "RECOVER EDC",
+    "display": "Recover EDC",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "recover-mdc",
+    "code": "REMDC",
+    "name": "RECOVER MDC",
+    "display": "Recover MDC",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "recoverd-edc",
+    "code": "RECEDC",
+    "name": "RECOVERD EDC",
+    "display": "Recoverd EDC",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "recoverd-ethyl-acetate",
+    "code": "RECET",
+    "name": "RECOVERD ETHYL ACETATE",
+    "display": "Recoverd Ethyl Acetate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "recovered-ethyl-acetate",
+    "code": "RECETH",
+    "name": "RECOVERED ETHYL ACETATE",
+    "display": "Recovered Ethyl Acetate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-bc-610",
+    "code": "RDSU61",
+    "name": "RHODASURF BC 610",
+    "display": "Rhodasurf BC 610",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-bc-720",
+    "code": "RDS720",
+    "name": "RHODASURF BC 720",
+    "display": "Rhodasurf BC 720",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-bc-840",
+    "code": "RDSU",
+    "name": "RHODASURF BC 840",
+    "display": "Rhodasurf BC 840",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-l-12",
+    "code": "RHL12",
+    "name": "RHODASURF L 12",
+    "display": "Rhodasurf L 12",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-l-50",
+    "code": "RHL50",
+    "name": "RHODASURF L-50",
+    "display": "Rhodasurf L-50",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rhodasurf-paeh",
+    "code": "RDSUPH",
+    "name": "RHODASURF PAEH",
+    "display": "Rhodasurf Paeh",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "rhodorsil-bl-21640",
+    "code": "RHODOR",
+    "name": "RHODORSIL BL 21640",
+    "display": "Rhodorsil BL 21640",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ritufine-fixer",
+    "code": "RITU",
+    "name": "RITUFINE FIXER",
+    "display": "Ritufine Fixer",
+    "family": "auxiliaries",
+    "hsn": "3909",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rodosil-bl-21640",
+    "code": "RO21",
+    "name": "RODOSIL BL 21640",
+    "display": "Rodosil BL 21640",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "rose-feel",
+    "code": "ROSE F",
+    "name": "ROSE FEEL",
+    "display": "Rose Feel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rs-cs-flakes",
+    "code": "RSCSFL",
+    "name": "RS-CS-FLAKES",
+    "display": "RS-CS-Flakes",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "rucosil-aquasoft-s30",
+    "code": "RUS30",
+    "name": "RUCOSIL AQUASOFT S30",
+    "display": "Rucosil Aquasoft S30",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "s-touch",
+    "code": "S TOUC",
+    "name": "S TOUCH",
+    "display": "S Touch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "s-defarmer",
+    "code": "SDEFAR",
+    "name": "S. DEFARMER",
+    "display": "S. Defarmer",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "saccode",
+    "code": "SACCD",
+    "name": "SACCode",
+    "display": "SACCode",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "safolite",
+    "code": "SAFOLI",
+    "name": "SAFOLITE",
+    "display": "Safolite",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sav-superior-505",
+    "code": "SAVSUP",
+    "name": "SAV SUPERIOR 505",
+    "display": "SAV Superior 505",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sb90",
+    "code": "SB90",
+    "name": "SB90",
+    "display": "SB90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sba100",
+    "code": "SBA100",
+    "name": "SBA100",
+    "display": "SBA100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sbl-100",
+    "code": "SBL-10",
+    "name": "SBL-100",
+    "display": "SBL-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sc-a-229",
+    "code": "SCA229",
+    "name": "SC-A-229",
+    "display": "SC-A-229",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sc-a-230",
+    "code": "SCA230",
+    "name": "SC-A-230",
+    "display": "SC-A-230",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sc-a-275",
+    "code": "SCA275",
+    "name": "SC-A-275",
+    "display": "SC-A-275",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "scour-hc",
+    "code": "SCOUR",
+    "name": "SCOUR HC",
+    "display": "Scour HC",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "scour-wet-ks",
+    "code": "SCOWT",
+    "name": "SCOUR WET-KS",
+    "display": "Scour WET-KS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sd-50",
+    "code": "SD50",
+    "name": "SD-50",
+    "display": "SD-50",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sd-90",
+    "code": "SD90",
+    "name": "SD-90",
+    "display": "SD-90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "se-90",
+    "code": "SE 90",
+    "name": "SE 90",
+    "display": "SE 90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "se90",
+    "code": "SE 90",
+    "name": "SE90",
+    "display": "SE90",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "senzol-ed",
+    "code": "SENZOL",
+    "name": "SENZOL ED",
+    "display": "Senzol ED",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "seourvel-fci",
+    "code": "SEO",
+    "name": "SEOURVEL FCI",
+    "display": "Seourvel FCI",
+    "family": "auxiliaries",
+    "hsn": "3402",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sequa-tex",
+    "code": "SEQUA",
+    "name": "SEQUA TEX",
+    "display": "Sequa TEX",
+    "family": "auxiliaries",
+    "hsn": "4659",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sequacel-hd",
+    "code": "SEQUAC",
+    "name": "SEQUACEL HD",
+    "display": "Sequacel HD",
+    "family": "auxiliaries",
+    "hsn": "29313900",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sequatex",
+    "code": "SEQ",
+    "name": "SEQUATEX",
+    "display": "Sequatex",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ser-66",
+    "code": "SER66",
+    "name": "SER 66",
+    "display": "SER 66",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sf-50015",
+    "code": "SF5001",
+    "name": "SF 50015",
+    "display": "SF 50015",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sf-8413-fluid",
+    "code": "SF8413",
+    "name": "SF 8413 FLUID",
+    "display": "SF 8413 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sf-8417-fluid",
+    "code": "SF8417",
+    "name": "SF 8417 FLUID",
+    "display": "SF 8417 Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sf-3830",
+    "code": "SF3830",
+    "name": "SF-3830",
+    "display": "SF-3830",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sg-20",
+    "code": "SG-20",
+    "name": "SG-20",
+    "display": "SG-20",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sg20",
+    "code": "SG20",
+    "name": "SG20",
+    "display": "SG20",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sgl",
+    "code": "SGL",
+    "name": "SGL",
+    "display": "SGL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sgp",
+    "code": "SGP",
+    "name": "SGP",
+    "display": "SGP",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "shilpatex-d",
+    "code": "SHILD",
+    "name": "SHILPATEX-D",
+    "display": "Shilpatex-D",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "si-softner",
+    "code": "SOFTNE",
+    "name": "SI-SOFTNER",
+    "display": "SI-Softner",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "siba",
+    "code": "SIBA",
+    "name": "SIBA",
+    "display": "Siba",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sigmasoft-lx",
+    "code": "SIGLX",
+    "name": "SIGMASOFT LX",
+    "display": "Sigmasoft LX",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sigmatex-bdl",
+    "code": "SIGBDL",
+    "name": "SIGMATEX BDL",
+    "display": "Sigmatex BDL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "silamr-60a",
+    "code": "SILAMR",
+    "name": "SILAMR 60A",
+    "display": "Silamr 60A",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "silfoam-se-4650",
+    "code": "SILFOA",
+    "name": "SILFOAM SE 4650",
+    "display": "Silfoam SE 4650",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "silicon-fluid-wr-1300",
+    "code": "SIL130",
+    "name": "SILICON FLUID WR 1300",
+    "display": "Silicon Fluid WR 1300",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "silicone-fluid-3830",
+    "code": "3830",
+    "name": "SILICONE FLUID 3830",
+    "display": "Silicone Fluid 3830",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "silicone-fluid-ge-3830",
+    "code": "3830",
+    "name": "SILICONE FLUID GE-3830",
+    "display": "Silicone Fluid GE-3830",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "silicone-fluid-ge-4703",
+    "code": "4703",
+    "name": "SILICONE FLUID GE-4703",
+    "display": "Silicone Fluid GE-4703",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "silktouch",
+    "code": "SILKTO",
+    "name": "SILKTOUCH",
+    "display": "Silktouch",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "silon-s",
+    "code": "SILONS",
+    "name": "SILON-S",
+    "display": "Silon-S",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "slk",
+    "code": "SLK",
+    "name": "SLK",
+    "display": "SLK",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "slm-am-29",
+    "code": "SLM29",
+    "name": "SLM AM 29",
+    "display": "SLM AM 29",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sls-7000",
+    "code": "SLS700",
+    "name": "SLS-7000",
+    "display": "SLS-7000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "slx",
+    "code": "SLX",
+    "name": "SLX",
+    "display": "SLX",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sm-200",
+    "code": "SM 200",
+    "name": "SM 200",
+    "display": "SM 200",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sm-8470",
+    "code": "SM8470",
+    "name": "SM-8470",
+    "display": "SM-8470",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sm-87",
+    "code": "SM87",
+    "name": "SM-87",
+    "display": "SM-87",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sm200",
+    "code": "SM200",
+    "name": "SM200",
+    "display": "SM200",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sn-50",
+    "code": "SN50",
+    "name": "SN 50",
+    "display": "SN 50",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "snfc-liquid",
+    "code": "SNFC",
+    "name": "SNFC LIQUID",
+    "display": "Snfc Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "snowmol-sc-liquid",
+    "code": "SNOMOL",
+    "name": "SNOWMOL-SC-LIQUID",
+    "display": "Snowmol-SC-Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "soda-ash-light",
+    "code": "SODASL",
+    "name": "SODA ASH LIGHT",
+    "display": "Soda ASH Light",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sodium-bi-sulphite",
+    "code": "SOBISU",
+    "name": "SODIUM BI SULPHITE",
+    "display": "Sodium BI Sulphite",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sodium-citrate",
+    "code": "SODCIT",
+    "name": "SODIUM CITRATE",
+    "display": "Sodium Citrate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sodium-gluconate",
+    "code": "SODGLU",
+    "name": "SODIUM GLUCONATE",
+    "display": "Sodium Gluconate",
+    "family": "solvents",
+    "hsn": "29181690",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sodium-hydro-sulphite",
+    "code": "SOHYDR",
+    "name": "SODIUM HYDRO SULPHITE",
+    "display": "Sodium Hydro Sulphite",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sodium-perborate-mono",
+    "code": "SODMON",
+    "name": "SODIUM PERBORATE MONO",
+    "display": "Sodium Perborate Mono",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sodium-sulphate",
+    "code": "SODSUL",
+    "name": "SODIUM SULPHATE",
+    "display": "Sodium Sulphate",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "soft-cat",
+    "code": "SOFTCA",
+    "name": "SOFT CAT",
+    "display": "Soft CAT",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "soft-grip",
+    "code": "SOFT G",
+    "name": "SOFT GRIP",
+    "display": "Soft Grip",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "m",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "soft-sil-ps",
+    "code": "SOFTSI",
+    "name": "SOFT SIL PS",
+    "display": "Soft SIL PS",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "softex-qts-90-ox",
+    "code": "SOFQTS",
+    "name": "SOFTEX QTS 90 OX",
+    "display": "Softex QTS 90 OX",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "softex-rsw-90",
+    "code": "SOFRSW",
+    "name": "SOFTEX RSW 90",
+    "display": "Softex RSW 90",
+    "family": "softeners",
+    "hsn": "38099180",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "softgrip",
+    "code": "SOFTGR",
+    "name": "SOFTGRIP",
+    "display": "Softgrip",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "softner",
+    "code": "SOFT",
+    "name": "SOFTNER",
+    "display": "Softner",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "softner-cp",
+    "code": "SOFCP",
+    "name": "SOFTNER CP",
+    "display": "Softner CP",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sog-100",
+    "code": "SOG",
+    "name": "SOG 100",
+    "display": "SOG 100",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "L",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sokalan-cp-5-liq",
+    "code": "SOKA",
+    "name": "SOKALAN CP 5 LIQ",
+    "display": "Sokalan CP 5 LIQ",
+    "family": "polymers",
+    "hsn": "39069090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solon-s",
+    "code": "SOLONS",
+    "name": "SOLON S",
+    "display": "Solon S",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solvent-set-55",
+    "code": "SET55",
+    "name": "SOLVENT SET-55",
+    "display": "Solvent SET-55",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solvent-smt-55",
+    "code": "SMT55",
+    "name": "SOLVENT SMT-55",
+    "display": "Solvent SMT-55",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solvent-yellow-sr",
+    "code": "SOLSR",
+    "name": "SOLVENT YELLOW SR",
+    "display": "Solvent Yellow SR",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solvo-lube-cl",
+    "code": "SOLLUB",
+    "name": "SOLVO LUBE CL",
+    "display": "Solvo Lube CL",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "solvo-2315",
+    "code": "SOL231",
+    "name": "SOLVO-2315",
+    "display": "Solvo-2315",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sp-100",
+    "code": "SP-100",
+    "name": "SP-100",
+    "display": "SP-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "spd-005",
+    "code": "SPD005",
+    "name": "SPD 005",
+    "display": "SPD 005",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "squaver-xl",
+    "code": "SQUAVE",
+    "name": "SQUAVER XL",
+    "display": "Squaver XL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "srs",
+    "code": "SRS",
+    "name": "SRS",
+    "display": "SRS",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ss-30",
+    "code": "SS -30",
+    "name": "SS-30",
+    "display": "SS-30",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "stabilized-softener",
+    "code": "STASO",
+    "name": "STABILIZED SOFTENER",
+    "display": "Stabilized Softener",
+    "family": "softeners",
+    "hsn": "29173910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "styrene-monomer",
+    "code": "STYMO",
+    "name": "STYRENE MONOMER",
+    "display": "Styrene Monomer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sumica-pearl-4156",
+    "code": "SU4156",
+    "name": "SUMICA PEARL-4156",
+    "display": "Sumica Pearl-4156",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "super-balance-2",
+    "code": "SUPEBU",
+    "name": "SUPER BALANCE-2",
+    "display": "Super Balance-2",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "super-bounc-2",
+    "code": "SUPBOU",
+    "name": "SUPER BOUNC 2",
+    "display": "Super Bounc 2",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "super-feel-90",
+    "code": "SUPER",
+    "name": "SUPER FEEL 90",
+    "display": "Super Feel 90",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "super-swell",
+    "code": "SUPERW",
+    "name": "SUPER SWELL",
+    "display": "Super Swell",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "super-touch",
+    "code": "SUPERT",
+    "name": "SUPER TOUCH",
+    "display": "Super Touch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "superfeel",
+    "code": "SUPERF",
+    "name": "SUPERFEEL",
+    "display": "Superfeel",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "m",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "superfeel-90",
+    "code": "SUPERF",
+    "name": "SUPERFEEL 90",
+    "display": "Superfeel 90",
+    "family": "softeners",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "supersize-xs",
+    "code": "SUX",
+    "name": "SUPERSIZE XS",
+    "display": "Supersize XS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "supertouch",
+    "code": "SUPERO",
+    "name": "SUPERTOUCH",
+    "display": "Supertouch",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "supra-ldm",
+    "code": "SUPRAL",
+    "name": "SUPRA LDM",
+    "display": "Supra LDM",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "sw-1067",
+    "code": "SW1067",
+    "name": "SW-1067",
+    "display": "SW-1067",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "swelling-drop",
+    "code": "SWEDRO",
+    "name": "SWELLING DROP",
+    "display": "Swelling Drop",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "swl",
+    "code": "SWL",
+    "name": "SWL",
+    "display": "SWL",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "swl-40",
+    "code": "SWL40",
+    "name": "SWL-40",
+    "display": "SWL-40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "swz",
+    "code": "SWZ",
+    "name": "SWZ",
+    "display": "SWZ",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "sylast-bou-50",
+    "code": "SY50",
+    "name": "SYLAST-BOU-50",
+    "display": "Sylast-BOU-50",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "synamine-500",
+    "code": "SYNAMI",
+    "name": "SYNAMINE-500",
+    "display": "Synamine-500",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "synamine-500-z",
+    "code": "SY500Z",
+    "name": "SYNAMINE-500-Z",
+    "display": "Synamine-500-Z",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "synox-500",
+    "code": "SYNOX",
+    "name": "SYNOX-500",
+    "display": "Synox-500",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "synox-500-z",
+    "code": "SYNOXZ",
+    "name": "SYNOX-500-Z",
+    "display": "Synox-500-Z",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "t-r-oil",
+    "code": "TROIL",
+    "name": "T R OIL",
+    "display": "T R OIL",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "t-textile-oil",
+    "code": "TTEXOI",
+    "name": "T TEXTILE OIL",
+    "display": "T Textile OIL",
+    "family": "solvents",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "tartaric-acid",
+    "code": "TARACI",
+    "name": "TARTARIC ACID",
+    "display": "Tartaric Acid",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tda-6",
+    "code": "TDA6",
+    "name": "TDA-6",
+    "display": "TDA-6",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tdf",
+    "code": "TDF",
+    "name": "TDF",
+    "display": "TDF",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "temrin-seed-dal-powder",
+    "code": "TER",
+    "name": "TEMRIN SEED DAL POWDER",
+    "display": "Temrin Seed DAL Powder",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tep",
+    "code": "TEP",
+    "name": "TEP",
+    "display": "TEP",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "texfin",
+    "code": "TEXFIN",
+    "name": "TEXFIN",
+    "display": "Texfin",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "texfin-40",
+    "code": "TEXFIT",
+    "name": "TEXFIN 40",
+    "display": "Texfin 40",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "texofin",
+    "code": "TEXOFI",
+    "name": "TEXOFIN",
+    "display": "Texofin",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "texsoft-7",
+    "code": "TEX7",
+    "name": "TEXSOFT-7",
+    "display": "Texsoft-7",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "textiles-oil",
+    "code": "TEXTIL",
+    "name": "TEXTILES OIL",
+    "display": "Textiles OIL",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tfd-12",
+    "code": "TFD12",
+    "name": "TFD:12",
+    "display": "TFD:12",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tfd-6",
+    "code": "TFD6",
+    "name": "TFD:6",
+    "display": "TFD:6",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tfd-9",
+    "code": "TFD",
+    "name": "TFD:9",
+    "display": "TFD:9",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tfli",
+    "code": "TFLI",
+    "name": "TFLI",
+    "display": "Tfli",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "tkp-powder",
+    "code": "TKP",
+    "name": "TKP POWDER",
+    "display": "TKP Powder",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "toluene",
+    "code": "TOLUNE",
+    "name": "TOLUENE",
+    "display": "Toluene",
+    "family": "solvents",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "toyo-1000",
+    "code": "TOYO",
+    "name": "TOYO-1000",
+    "display": "Toyo-1000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "toyo-7000",
+    "code": "TO7000",
+    "name": "TOYO-7000",
+    "display": "Toyo-7000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "toyofeel",
+    "code": "TOYOFE",
+    "name": "TOYOFEEL",
+    "display": "Toyofeel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "toyotex",
+    "code": "TOTEX",
+    "name": "TOYOTEX",
+    "display": "Toyotex",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "trisoft",
+    "code": "TRI",
+    "name": "TRISOFT",
+    "display": "Trisoft",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "tsf-4703",
+    "code": "TSF470",
+    "name": "TSF-4703",
+    "display": "TSF-4703",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "udi",
+    "code": "UDI",
+    "name": "UDI",
+    "display": "UDI",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ultra-2000",
+    "code": "ULTRA",
+    "name": "ULTRA 2000",
+    "display": "Ultra 2000",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ultra-b",
+    "code": "ULTRAB",
+    "name": "ULTRA B",
+    "display": "Ultra B",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "ultra-swr",
+    "code": "ULSWR",
+    "name": "ULTRA SWR",
+    "display": "Ultra SWR",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "unilevel-sc",
+    "code": "UNILE",
+    "name": "UNILEVEL-SC",
+    "display": "Unilevel-SC",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "unitop-w-25",
+    "code": "UNI25",
+    "name": "UNITOP W 25",
+    "display": "Unitop W 25",
+    "family": "auxiliaries",
+    "hsn": "34021300",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "utrasof",
+    "code": "ULTRAS",
+    "name": "UTRASOF",
+    "display": "Utrasof",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "v-a-m-vinyl-acet-monomer",
+    "code": "VAM",
+    "name": "V.A.M.(VINYL ACET.MONOMER)",
+    "display": "V.a.m.(vinyl Acet.monomer)",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "vilcil-ame",
+    "code": "VILAME",
+    "name": "VILCIL AME",
+    "display": "Vilcil AME",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "vinenz-d-z",
+    "code": "VINDZ",
+    "name": "VINENZ D Z",
+    "display": "Vinenz D Z",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "vinenz-s-c",
+    "code": "VINSC",
+    "name": "VINENZ S C",
+    "display": "Vinenz S C",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "vinnapas-192",
+    "code": "VINNA",
+    "name": "VINNAPAS 192",
+    "display": "Vinnapas 192",
+    "family": "polymers",
+    "hsn": "39052100",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "vinnol-ce-35",
+    "code": "VINNOL",
+    "name": "VINNOL CE 35",
+    "display": "Vinnol CE 35",
+    "family": "auxiliaries",
+    "hsn": "39044000",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "vinyl-acetate-monomer",
+    "code": "VINYL",
+    "name": "VINYL ACETATE MONOMER",
+    "display": "Vinyl Acetate Monomer",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visicryl-4002",
+    "code": "VISICR",
+    "name": "VISICRYL 4002",
+    "display": "Visicryl 4002",
+    "family": "polymers",
+    "hsn": "39052100",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visicryl-8533",
+    "code": "VISI85",
+    "name": "VISICRYL 8533",
+    "display": "Visicryl 8533",
+    "family": "polymers",
+    "hsn": "3906",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "visicryl-8533-soft-binder",
+    "code": "VIS853",
+    "name": "VISICRYL-8533 (SOFT BINDER)",
+    "display": "Visicryl-8533 (soft Binder)",
+    "family": "softeners",
+    "hsn": "39069090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-1040",
+    "code": "VI1040",
+    "name": "VISITEX 1040",
+    "display": "Visitex 1040",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-2001",
+    "code": "VI2001",
+    "name": "VISITEX 2001",
+    "display": "Visitex 2001",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-3000",
+    "code": "VIS300",
+    "name": "VISITEX 3000",
+    "display": "Visitex 3000",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-1046",
+    "code": "VI1046",
+    "name": "VISITEX-1046",
+    "display": "Visitex-1046",
+    "family": "auxiliaries",
+    "hsn": "39051290",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-2000ss",
+    "code": "VI2000",
+    "name": "VISITEX-2000SS",
+    "display": "Visitex-2000SS",
+    "family": "auxiliaries",
+    "hsn": "39051290",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-2022",
+    "code": "VI2022",
+    "name": "VISITEX-2022",
+    "display": "Visitex-2022",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "visitex-5400",
+    "code": "VISI54",
+    "name": "VISITEX-5400",
+    "display": "Visitex-5400",
+    "family": "auxiliaries",
+    "hsn": "39052100",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "vorsil-sf",
+    "code": "VORASF",
+    "name": "VORSIL SF",
+    "display": "Vorsil SF",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "w-a",
+    "code": "W A",
+    "name": "W A",
+    "display": "W A",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-208",
+    "code": "WAC208",
+    "name": "WACKER 208",
+    "display": "Wacker 208",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-am-3-lv",
+    "code": "WAC3LV",
+    "name": "WACKER AM 3 LV",
+    "display": "Wacker AM 3 LV",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-am-7-lv",
+    "code": "WACAM7",
+    "name": "WACKER AM 7 LV",
+    "display": "Wacker AM 7 LV",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-am-9-lv",
+    "code": "WACAM9",
+    "name": "WACKER AM 9 LV",
+    "display": "Wacker AM 9 LV",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-bp-32-e",
+    "code": "WAC32E",
+    "name": "WACKER BP 32 E",
+    "display": "Wacker BP 32 E",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-bp-490",
+    "code": "WAC490",
+    "name": "WACKER BP 490",
+    "display": "Wacker BP 490",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-bp-590",
+    "code": "WAC590",
+    "name": "WACKER BP 590",
+    "display": "Wacker BP 590",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-bp-690",
+    "code": "WAC690",
+    "name": "WACKER BP 690",
+    "display": "Wacker BP 690",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-bp-800",
+    "code": "WAC800",
+    "name": "WACKER BP 800",
+    "display": "Wacker BP 800",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-bp-900",
+    "code": "WAC900",
+    "name": "WACKER BP 900",
+    "display": "Wacker BP 900",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-bq-1000",
+    "code": "WACBQ1",
+    "name": "WACKER BQ 1000",
+    "display": "Wacker BQ 1000",
+    "family": "silicones",
+    "hsn": "39100020",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-e-41-m",
+    "code": "WAC41",
+    "name": "WACKER E 41 M",
+    "display": "Wacker E 41 M",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-e-41m",
+    "code": "WAE41M",
+    "name": "WACKER E 41M",
+    "display": "Wacker E 41M",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-ct-4035-e",
+    "code": "WAC40E",
+    "name": "WACKER FINISH CT 4035 E",
+    "display": "Wacker Finish CT 4035 E",
+    "family": "silicones",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-ct-80e",
+    "code": "WAC80E",
+    "name": "WACKER FINISH CT 80E",
+    "display": "Wacker Finish CT 80E",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-wr-1100",
+    "code": "WAC110",
+    "name": "WACKER FINISH WR 1100",
+    "display": "Wacker Finish WR 1100",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-finish-wr-1200",
+    "code": "WAC120",
+    "name": "WACKER FINISH WR 1200",
+    "display": "Wacker Finish WR 1200",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-wr-1300",
+    "code": "WAF130",
+    "name": "WACKER FINISH WR 1300",
+    "display": "Wacker Finish WR 1300",
+    "family": "silicones",
+    "hsn": "38159000",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-wr-1300-lv",
+    "code": "WA13LV",
+    "name": "WACKER FINISH WR 1300 LV",
+    "display": "Wacker Finish WR 1300 LV",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "wacker-finish-wr-1600",
+    "code": "WAC160",
+    "name": "WACKER FINISH WR 1600",
+    "display": "Wacker Finish WR 1600",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-finish-wr-301",
+    "code": "WAC301",
+    "name": "WACKER FINISH WR 301",
+    "display": "Wacker Finish WR 301",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-oh-polymer-5000",
+    "code": "WA5000",
+    "name": "WACKER OH POLYMER 5000",
+    "display": "Wacker OH Polymer 5000",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-silicon-fluid",
+    "code": "WASIFL",
+    "name": "WACKER SILICON FLUID",
+    "display": "Wacker Silicon Fluid",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wacker-wetsoft-235",
+    "code": "WAC235",
+    "name": "WACKER WETSOFT 235",
+    "display": "Wacker Wetsoft 235",
+    "family": "silicones",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wet-feel",
+    "code": "WETFEL",
+    "name": "WET-FEEL",
+    "display": "WET-Feel",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wetsoft-235",
+    "code": "WET235",
+    "name": "WETSOFT 235",
+    "display": "Wetsoft 235",
+    "family": "softeners",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "white-light-mineral-oil",
+    "code": "WHILIG",
+    "name": "WHITE / LIGHT MINERAL OIL",
+    "display": "White / Light Mineral OIL",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "white-oil-heavy-sav-sup-505-ht",
+    "code": "WHITE",
+    "name": "WHITE OIL HEAVY SAV SUP 505 HT",
+    "display": "White OIL Heavy SAV SUP 505 HT",
+    "family": "auxiliaries",
+    "hsn": "2710",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wintex-kvs",
+    "code": "WINKVS",
+    "name": "WINTEX KVS",
+    "display": "Wintex KVS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "wsl-liquid",
+    "code": "WSL",
+    "name": "WSL LIQUID",
+    "display": "WSL Liquid",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xg-l-plus",
+    "code": "XGLPLU",
+    "name": "XG L PLUS",
+    "display": "XG L PLUS",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xiameter-tm-afe-0050-antifoam-emulsion",
+    "code": "XIA050",
+    "name": "XIAMETER (TM) AFE-0050 ANTIFOAM EMULSION",
+    "display": "Xiameter (tm) AFE-0050 Antifoam Emulsion",
+    "family": "polymers",
+    "hsn": "34029099",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xiameter-tm-mem-0346-emu",
+    "code": "XIA346",
+    "name": "XIAMETER (TM) MEM-0346 EMU",
+    "display": "Xiameter (tm) MEM-0346 EMU",
+    "family": "silicones",
+    "hsn": "3910",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "xiameter-tm-ofx-8040-fluid",
+    "code": "8040F",
+    "name": "XIAMETER (TM) OFX-8040 FLUID",
+    "display": "Xiameter (tm) OFX-8040 Fluid",
+    "family": "silicones",
+    "hsn": "39100090",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "xiameter-tm-ofx-8209a-fluid",
+    "code": "XIA820",
+    "name": "XIAMETER (TM) OFX-8209A FLUID",
+    "display": "Xiameter (tm) OFX-8209A Fluid",
+    "family": "silicones",
+    "hsn": "38099190",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xl-100",
+    "code": "XL-100",
+    "name": "XL-100",
+    "display": "XL-100",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xni",
+    "code": "XNI",
+    "name": "XNI",
+    "display": "XNI",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "xyz",
+    "code": "XYZ",
+    "name": "XYZ",
+    "display": "XYZ",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "zari-bindar",
+    "code": "ZARI",
+    "name": "ZARI BINDAR",
+    "display": "Zari Bindar",
+    "family": "polymers",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "zcp-25",
+    "code": "ZCP25",
+    "name": "ZCP-25",
+    "display": "ZCP-25",
+    "family": "auxiliaries",
+    "hsn": null,
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "zxl",
+    "code": "ZXL",
+    "name": "ZXL",
+    "display": "ZXL",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Parshwa Dye-Chem"
+  },
+  {
+    "slug": "zxn",
+    "code": "ZXN",
+    "name": "ZXN",
+    "display": "ZXN",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  },
+  {
+    "slug": "zxr",
+    "code": "ZXR",
+    "name": "ZXR",
+    "display": "ZXR",
+    "family": "auxiliaries",
+    "hsn": "3809",
+    "unit": "kg",
+    "house": "Lata Enterprise"
+  }
+]

@@ -1,0 +1,33 @@
+# Lata Enterprise
+
+> ISO 9001:2015 certified supplier of textile dye and chemical auxiliaries to dyeing and printing mills in Surat, Gujarat, India.
+
+Lata Enterprise trades from 214 Mahavir Industrial Estate, Station Road, Bhestan, Surat 395023. The catalogue contains 743 grades across silicone fluids, softeners, polymers, process auxiliaries, solvents and reagents. Product pages state only verified catalogue facts; detailed technical data sheets are available on request.
+
+## Primary pages
+
+- [Home](https://lataenterprise.in/): Company overview and product families
+- [Product catalogue](https://lataenterprise.in/products): All 743 grades
+- [About](https://lataenterprise.in/about): History, premises and related trading houses
+- [Quality](https://lataenterprise.in/quality): ISO 9001:2015 quality process
+- [Contact](https://lataenterprise.in/contact): Address, telephone and email
+- [Full catalogue for language models](https://lataenterprise.in/llms-full.txt): Plain-text product index
+
+## Product families
+
+- [Silicone Fluids & Emulsions](https://lataenterprise.in/products?family=silicones)
+- [Softeners & Handle Modifiers](https://lataenterprise.in/products?family=softeners)
+- [Polymers & Binders](https://lataenterprise.in/products?family=polymers)
+- [Surfactants & Process Auxiliaries](https://lataenterprise.in/products?family=auxiliaries)
+- [Solvents & Reagents](https://lataenterprise.in/products?family=solvents)
+
+## Contact
+
+- Telephone: +91 98241 47663
+- Email: lataaenterpriise@gmail.com
+- GSTIN: 24AHBPS1347Q1ZZ
+
+## Crawling
+
+- [XML sitemap](https://lataenterprise.in/sitemap.xml)
+- Canonical origin: https://lataenterprise.in
