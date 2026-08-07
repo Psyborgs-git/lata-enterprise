@@ -18,7 +18,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const PUBLIC = join(ROOT, "public");
 const DIST = join(ROOT, "lataenterprise.com");
-const SITE = "https://lataenterprise.in";
+const SITE = "https://lataenterprise.com";
 const SITE_NAME = "Lata Enterprise";
 const DEFAULT_IMAGE = `${SITE}/renders/og-cover.jpg`;
 

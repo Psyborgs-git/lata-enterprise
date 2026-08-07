@@ -1,6 +1,6 @@
 import { company } from "@/data/company";
 
-export const SITE_URL = "https://lataenterprise.in";
+export const SITE_URL = "https://lataenterprise.com";
 export const DEFAULT_SOCIAL_IMAGE = `${SITE_URL}/renders/og-cover.jpg`;
 
 export type JsonLd = Record<string, unknown>;
